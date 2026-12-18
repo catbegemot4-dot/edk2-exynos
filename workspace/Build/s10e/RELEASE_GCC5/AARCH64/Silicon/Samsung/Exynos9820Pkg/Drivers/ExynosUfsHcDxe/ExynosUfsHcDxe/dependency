@@ -1,0 +1,9 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosUfsHcDxe/ExynosUfsHcDxe/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosUfsHcDxe/ExynosUfsHcDxe/OUTPUT/ExynosUfsHcDxe.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosUfsHcDxe/ExynosUfsHcDxe/OUTPUT/ufs-cal-9820.obj.deps
+
+               

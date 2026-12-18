@@ -1,0 +1,16 @@
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/CpuArch.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/LzmaDec.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/UefiLzma.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/LzmaCustomDecompressLib.inf
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/LzmaDecompress.c
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/7zTypes.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/Precomp.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/7zVersion.h
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/LzmaCustomDecompressLib/LzmaCustomDecompressLib/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/LzFind.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/GuidedSectionExtraction.c
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/LzmaDec.c
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/LzHash.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/LzmaDecompressLibInternal.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/Compiler.h
+/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/Sdk/C/LzFind.c

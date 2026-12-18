@@ -1,0 +1,9 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/UefiHiiLib/UefiHiiLib/OUTPUT/HiiLanguage.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/UefiHiiLib/UefiHiiLib/OUTPUT/HiiLib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/UefiHiiLib/UefiHiiLib/OUTPUT/HiiString.obj.deps
+
+               

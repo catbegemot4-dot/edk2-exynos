@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_DXE_DEPEX -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/964EFA94-9929-4EF8-9E68-8F6F6FA62E63KernelErrataPatcher/964EFA94-9929-4EF8-9E68-8F6F6FA62E63SEC1.1.dpx /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/KernelErrataPatcher/KernelErrataPatcher/OUTPUT/KernelErrataPatcher.depex

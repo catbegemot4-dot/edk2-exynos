@@ -1,0 +1,8 @@
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/Arm
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib
+-I/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/DEBUG
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Include
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Test/UnitTest/Include
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Include/AArch64

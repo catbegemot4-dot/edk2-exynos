@@ -1,0 +1,11 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/KernelErrataPatcher/KernelErrataPatcher/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/KernelErrataPatcher/KernelErrataPatcher/OUTPUT/KernelErrataPatcher.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/KernelErrataPatcher/KernelErrataPatcher/OUTPUT/OsLoaderHelper.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/KernelErrataPatcher/KernelErrataPatcher/OUTPUT/Utilities.obj.deps
+
+               

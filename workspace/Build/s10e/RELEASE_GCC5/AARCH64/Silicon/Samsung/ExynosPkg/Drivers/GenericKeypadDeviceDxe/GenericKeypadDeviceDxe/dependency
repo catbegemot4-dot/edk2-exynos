@@ -1,0 +1,7 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/GenericKeypadDeviceDxe/GenericKeypadDeviceDxe/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/GenericKeypadDeviceDxe/GenericKeypadDeviceDxe/OUTPUT/GenericKeypadDevice.obj.deps
+
+               

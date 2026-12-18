@@ -1,0 +1,6 @@
+Sec (Fixed Flash Address, BaseAddress=0x0090001f38, EntryPoint=0x009000a0c8, Type=TE)
+(GUID=8AF09F13-44C5-96EC-1437-DD899CB5EE5D .textbaseaddress=0x0090002000 .databaseaddress=0x009000c000)
+(IMAGE=/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/PrePi/PrePi/DEBUG/Sec.efi)
+
+
+

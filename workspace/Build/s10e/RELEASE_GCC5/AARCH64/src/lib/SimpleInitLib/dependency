@@ -1,0 +1,31 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/aboot.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/array.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/base64.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/fdtparser.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/keyval.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/language.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/list.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/param.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/readable.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/reboot.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/replace.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/strings.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/uefi.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lib/SimpleInitLib/OUTPUT/url.obj.deps
+
+               

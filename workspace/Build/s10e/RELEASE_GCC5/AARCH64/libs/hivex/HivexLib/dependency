@@ -1,0 +1,19 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/handle.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/node.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/offset-list.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/utf16.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/util.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/value.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/visit.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/hivex/HivexLib/OUTPUT/libs/hivex/lib/write.obj.deps
+
+               

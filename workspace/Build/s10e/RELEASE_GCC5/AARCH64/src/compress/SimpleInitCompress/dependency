@@ -1,0 +1,9 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/compress/SimpleInitCompress/OUTPUT/compress.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/compress/SimpleInitCompress/OUTPUT/compressors.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/compress/SimpleInitCompress/OUTPUT/gzip.obj.deps
+
+               

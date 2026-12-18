@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/F1249C4E-8995-4BB6-9D44-E0CD4FF709FCKernelFdtDxe/F1249C4E-8995-4BB6-9D44-E0CD4FF709FCSEC2.1.pe32 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/kernelfdt/KernelFdtDxe/OUTPUT/KernelFdtDxe.efi

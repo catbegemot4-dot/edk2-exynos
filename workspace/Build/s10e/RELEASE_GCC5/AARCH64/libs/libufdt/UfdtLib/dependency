@@ -1,0 +1,15 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/libufdt/UfdtLib/OUTPUT/libs/libufdt/sysdeps/libufdt_sysdeps_vendor.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/libufdt/UfdtLib/OUTPUT/libs/libufdt/ufdt_convert.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/libufdt/UfdtLib/OUTPUT/libs/libufdt/ufdt_node.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/libufdt/UfdtLib/OUTPUT/libs/libufdt/ufdt_node_pool.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/libufdt/UfdtLib/OUTPUT/libs/libufdt/ufdt_overlay.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/libufdt/UfdtLib/OUTPUT/libs/libufdt/ufdt_prop_dict.obj.deps
+
+               

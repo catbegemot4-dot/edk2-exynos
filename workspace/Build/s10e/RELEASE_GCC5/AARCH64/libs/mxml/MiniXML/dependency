@@ -1,0 +1,23 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-attr.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-entity.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-file.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-get.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-index.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-node.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-private.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-search.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-set.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/mxml/MiniXML/OUTPUT/libs/mxml/mxml-string.obj.deps
+
+               

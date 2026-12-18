@@ -1,0 +1,7 @@
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseSynchronizationLib/AArch64
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseSynchronizationLib
+-I/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib/DEBUG
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Include
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Test/UnitTest/Include
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Include/AArch64

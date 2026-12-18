@@ -1,0 +1,65 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lua-uefi/liolib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lua-uefi/loslib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lapi.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lauxlib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lbaselib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lcode.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lcorolib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lctype.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/ldblib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/ldebug.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/ldo.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/ldump.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lfunc.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lgc.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/llex.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lmathlib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lmem.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/loadlib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lobject.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lopcodes.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lparser.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lstate.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lstring.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lstrlib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/ltable.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/ltablib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/ltm.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lundump.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lutf8lib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lvm.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/lua/LuaLib/OUTPUT/libs/lua/lzio.obj.deps
+
+               

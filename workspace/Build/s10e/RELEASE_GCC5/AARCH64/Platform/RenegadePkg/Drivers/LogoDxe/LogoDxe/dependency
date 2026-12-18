@@ -1,0 +1,7 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/LogoDxe/LogoDxe/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/LogoDxe/LogoDxe/OUTPUT/Logo.obj.deps
+
+               

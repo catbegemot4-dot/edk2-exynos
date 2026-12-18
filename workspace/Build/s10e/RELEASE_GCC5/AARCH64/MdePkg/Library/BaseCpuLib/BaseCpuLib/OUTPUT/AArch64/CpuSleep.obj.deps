@@ -1,0 +1,6 @@
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseCpuLib/BaseCpuLib/OUTPUT/AArch64/CpuSleep.obj:  /home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseCpuLib/AArch64/CpuSleep.S \
+ /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseCpuLib/BaseCpuLib/DEBUG/AutoGen.h \
+ /home/vola/edk2-exynos/Common/edk2/MdePkg/Include/Base.h \
+ /home/vola/edk2-exynos/Common/edk2/MdePkg/Include/AArch64/ProcessorBind.h
+
+# Updated 

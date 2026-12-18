@@ -1,0 +1,119 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/filesystem/fs.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/filesystem/fs_info.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/filesystem/fsh.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/filesystem/string.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/libs/boot_logo_lib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/libs/io_lib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/libs/uefi_boot_manager_lib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/libs/uefi_lib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/boot_service.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/bootopt.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/char16.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/devicepath.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/event.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/guid.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/handle.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/input_key.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/runtime_service.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/status.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/data/time.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/absolute_pointer.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/acpi_table.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/block_io.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/boot_logo.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/boot_logo2.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/boot_manager_policy.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/component_name.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/component_name2.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/deferred_image_load.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/disk_info.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/disk_io.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/file.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/graphics_output.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/loaded_image.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/partition_info.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/ramdisk.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/security2_arch.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/security_arch.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/serial_io.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/simple_file_system.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/simple_pointer.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/simple_text_input.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/simple_text_output.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/protocols/timestamp.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/file_info.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/guids.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/libs.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/system_table.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/uefi/uefi.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/abootimg.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/conf.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/data.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/feature.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/libs.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/locate.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/logger.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/lua.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/nanosvg.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/lua/SimpleInitLua/OUTPUT/url.obj.deps
+
+               

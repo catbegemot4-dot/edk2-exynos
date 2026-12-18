@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/53B2C4DB-E840-D17C-76FF-5E49F92383BDLogoDxe/53B2C4DB-E840-D17C-76FF-5E49F92383BDSEC2.1.pe32 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/LogoDxe/LogoDxe/OUTPUT/LogoDxe.efi

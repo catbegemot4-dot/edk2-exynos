@@ -1,0 +1,8 @@
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/libufdt/sysdeps/libufdt_sysdeps_vendor.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/libufdt/ufdt_overlay.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/libufdt/ufdt_node_pool.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/libufdt/ufdt_node.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/libufdt/ufdt_convert.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/libufdt/ufdt_prop_dict.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/libufdt/UfdtLib.inf
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/libufdt/UfdtLib/DEBUG/AutoGen.h

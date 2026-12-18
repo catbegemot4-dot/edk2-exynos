@@ -1,0 +1,8 @@
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsicInternal.h
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseIoLibIntrinsic/IoLibTdx.h
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsic/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseIoLibIntrinsic/IoLibMmioBuffer.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseIoLibIntrinsic/IoHighLevel.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsic.inf
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseIoLibIntrinsic/IoLibNoIo.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseIoLibIntrinsic/IoLibInternalTdxNull.c

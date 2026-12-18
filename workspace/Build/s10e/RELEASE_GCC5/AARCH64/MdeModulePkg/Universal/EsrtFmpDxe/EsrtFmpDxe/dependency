@@ -1,0 +1,9 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Universal/EsrtFmpDxe/EsrtFmpDxe/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Universal/EsrtFmpDxe/EsrtFmpDxe/OUTPUT/EsrtFmp.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Universal/EsrtFmpDxe/EsrtFmpDxe/OUTPUT/EsrtFmpDebugPrint.obj.deps
+
+               

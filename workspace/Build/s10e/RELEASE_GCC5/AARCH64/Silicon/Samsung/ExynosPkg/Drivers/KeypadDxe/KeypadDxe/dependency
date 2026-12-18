@@ -1,0 +1,13 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/KeypadDxe/KeypadDxe/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/KeypadDxe/KeypadDxe/OUTPUT/ComponentName.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/KeypadDxe/KeypadDxe/OUTPUT/Keypad.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/KeypadDxe/KeypadDxe/OUTPUT/KeypadController.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/KeypadDxe/KeypadDxe/OUTPUT/KeypadTextIn.obj.deps
+
+               

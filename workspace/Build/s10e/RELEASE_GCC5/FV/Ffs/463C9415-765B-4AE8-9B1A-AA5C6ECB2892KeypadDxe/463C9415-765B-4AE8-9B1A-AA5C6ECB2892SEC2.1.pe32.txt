@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/463C9415-765B-4AE8-9B1A-AA5C6ECB2892KeypadDxe/463C9415-765B-4AE8-9B1A-AA5C6ECB2892SEC2.1.pe32 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/KeypadDxe/KeypadDxe/OUTPUT/KeypadDxe.efi

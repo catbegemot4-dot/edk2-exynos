@@ -1,0 +1,12 @@
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Include/AArch64/ProcessorBind.h:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Include/Base.h:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Include/Library/PcdLib.h:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/CpuBreakpoint.S:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/DisableInterrupts.S:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/EnableInterrupts.S:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/GetInterruptsState.S:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/MemoryFence.S:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/SetJumpLongJump.S:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/SpeculationBarrier.S:
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseLib/AArch64/SwitchStack.S:
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/DEBUG/AutoGen.h:

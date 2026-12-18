@@ -1,0 +1,1 @@
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/Exynos9820Pkg/Drivers/S6sy761TouchDxe/S6sy761TouchDxe/GNUmakefile

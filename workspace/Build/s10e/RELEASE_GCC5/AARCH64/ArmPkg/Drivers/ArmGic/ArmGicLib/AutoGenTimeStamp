@@ -1,0 +1,7 @@
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Drivers/ArmGic/ArmGicLib.c
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Drivers/ArmGic/ArmGicLib/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Drivers/ArmGic/GicV2/ArmGicV2NonSecLib.c
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Drivers/ArmGic/GicV2/ArmGicV2Lib.c
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Drivers/ArmGic/GicV3/AArch64/ArmGicV3.S
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Drivers/ArmGic/ArmGicLib.inf
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Drivers/ArmGic/ArmGicNonSecLib.c

@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_DXE_DEPEX -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/9C3F5D21-9820-4B22-A9D4-8E2F3A4B5C6DS6sy761TouchDxe/9C3F5D21-9820-4B22-A9D4-8E2F3A4B5C6DSEC1.1.dpx /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/Exynos9820Pkg/Drivers/S6sy761TouchDxe/S6sy761TouchDxe/OUTPUT/S6sy761TouchDxe.depex

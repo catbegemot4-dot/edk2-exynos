@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/7A1D3B09-9820-4C33-9E12-4F5A6B7C8D9EExynosDwMmcDxe/7A1D3B09-9820-4C33-9E12-4F5A6B7C8D9ESEC2.1.pe32 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosDwMmcDxe/ExynosDwMmcDxe/OUTPUT/ExynosDwMmcDxe.efi

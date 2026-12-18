@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_DXE_DEPEX -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/7A1D3B09-9820-4C33-9E12-4F5A6B7C8D9EExynosDwMmcDxe/7A1D3B09-9820-4C33-9E12-4F5A6B7C8D9ESEC1.1.dpx /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosDwMmcDxe/ExynosDwMmcDxe/OUTPUT/ExynosDwMmcDxe.depex

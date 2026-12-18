@@ -1,0 +1,4 @@
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseStackCheckLib/BaseStackCheckLib.inf
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseStackCheckLib/BaseStackCheckNull.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/BaseStackCheckLib/BaseStackCheckGcc.c
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseStackCheckLib/BaseStackCheckLib/DEBUG/AutoGen.h

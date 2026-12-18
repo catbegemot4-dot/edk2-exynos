@@ -1,0 +1,217 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers/dummy.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers/modes.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers/uefi_gop.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers/uefi_keyboard.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers/uefi_pointer.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers/uefi_touch.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers/uefi_uga.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/decoders/bmp.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/decoders/freetype.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/decoders/image.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/decoders/jpeg.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/decoders/png.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/decoders/stb.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/decoders/svg.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/lvgl/lib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/lvgl/lvgl.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/lvgl/obj.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/activity.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/lua.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/render.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/render_event.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/render_obj.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/lua/sysbar.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/theme/icon.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attributes/bool.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attributes/generic.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attributes/image.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attributes/input.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attributes/layout.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attributes/pos.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attributes/size.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/data/attr_hands.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/data/obj_hands.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/data/style_props.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/data/style_set_type.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/activity.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/app.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/attribute.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/code.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/event.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/inline.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/lib.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/object.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/objects.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/render.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/struct.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/engine/style.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/filemgr/filemgr.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/filemgr/fileopen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/filemgr/filetab.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/filemgr/fileview.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/bootmgr/bootdata_efi.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/bootmgr/bootdata_linux.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/bootmgr/bootdata_memreg.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/bootmgr/bootdata_uefi_option.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/bootmgr/bootitem.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/bootmgr/bootmgr.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/widgets/filepicker.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/widgets/inputbox.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/widgets/msgbox.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/settings/language.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/settings/mouse.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/settings/theme.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/conftool/confload.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/conftool/confsave.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/conftool/conftool.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/conftool/create.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/term/baudrates.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/term/console.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/term/serialopen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/term/serialport.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/term/termview.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/core/bootmenu.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/core/clipboard.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/core/ctrl_pad.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/core/guiapp.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/core/snackbar.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/core/splash.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/core/sysbar.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/abootimg.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/acpi.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/benchmark.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/boot_linux.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/calendar.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/fdt.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/logviewer.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/picture.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/pointer_test.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/ramdisk.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/scr_test.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/text_editor.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/uefi_bootmenu.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/uefi_dxe_load.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/uefi_mass.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/uefi_shell.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/apps/uefi_start.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/regedit/edit_value.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/regedit/regedit.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/interface/regedit/string.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/string/string.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/activities.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/activity.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/color.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/drivers.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/gui_init.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/guidrv.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/gui/SimpleInitGUI/OUTPUT/tools.obj.deps
+
+               

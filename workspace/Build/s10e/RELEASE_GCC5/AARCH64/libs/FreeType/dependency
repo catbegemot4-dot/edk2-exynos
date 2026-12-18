@@ -1,0 +1,83 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/autofit/autofit.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftbase.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftbbox.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftbdf.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftbitmap.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftcid.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftdebug.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftfstype.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftgasp.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftglyph.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftgxval.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftinit.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftmm.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftotval.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftpatent.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftpfr.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftstroke.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftsynth.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftsystem.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/fttype1.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/base/ftwinfnt.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/bdf/bdf.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/bzip2/ftbzip2.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/cache/ftcache.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/cff/cff.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/cid/type1cid.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/gzip/ftgzip.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/lzw/ftlzw.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/pcf/pcf.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/pfr/pfr.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/psaux/psaux.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/pshinter/pshinter.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/psnames/psnames.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/raster/raster.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/sfnt/sfnt.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/smooth/smooth.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/truetype/truetype.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/type1/type1.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/type42/type42.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/FreeType/OUTPUT/freetype/src/winfonts/winfnt.obj.deps
+
+               

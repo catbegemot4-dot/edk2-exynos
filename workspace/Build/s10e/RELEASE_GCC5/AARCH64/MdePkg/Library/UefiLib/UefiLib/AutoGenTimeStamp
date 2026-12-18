@@ -1,0 +1,9 @@
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/Console.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/UefiLib.inf
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/UefiLib.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/UefiDriverModel.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/UefiNotTiano.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/UefiLibPrint.c
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/UefiLibInternal.h
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiLib/UefiLib/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/Common/edk2/MdePkg/Library/UefiLib/Acpi.c

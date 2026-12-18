@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/6D77B2BB-69EB-42AB-BECF-4F40C89568C3SimpleInitMain/6D77B2BB-69EB-42AB-BECF-4F40C89568C3SEC2.1.pe32 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/main/SimpleInitMain/OUTPUT/SimpleInitMain.efi

@@ -1,0 +1,14 @@
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/oper.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/file.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/utils.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/locked.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/string.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/volume.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/drivers.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/internal.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/layer/template.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/layer/overlay.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/layer/assets.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/layer/uefi.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/layer/zip.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/OUTPUT/volume/uefi.obj

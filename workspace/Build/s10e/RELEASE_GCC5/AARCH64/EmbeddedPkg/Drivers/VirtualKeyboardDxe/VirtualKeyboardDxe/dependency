@@ -1,0 +1,9 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/EmbeddedPkg/Drivers/VirtualKeyboardDxe/VirtualKeyboardDxe/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/EmbeddedPkg/Drivers/VirtualKeyboardDxe/VirtualKeyboardDxe/OUTPUT/ComponentName.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/EmbeddedPkg/Drivers/VirtualKeyboardDxe/VirtualKeyboardDxe/OUTPUT/VirtualKeyboard.obj.deps
+
+               

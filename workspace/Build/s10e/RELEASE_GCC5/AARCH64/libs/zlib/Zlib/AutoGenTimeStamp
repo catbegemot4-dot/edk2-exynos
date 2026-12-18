@@ -1,0 +1,15 @@
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/inftrees.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/gzclose.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/crc32.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/compress.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/zutil.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/trees.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/adler32.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/uncompr.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/Zlib.inf
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/deflate.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/gzread.c
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/inffast.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/gzwrite.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/libs/zlib/inflate.c

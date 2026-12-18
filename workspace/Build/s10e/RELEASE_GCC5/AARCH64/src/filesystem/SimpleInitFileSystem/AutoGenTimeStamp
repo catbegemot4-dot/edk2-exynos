@@ -1,0 +1,16 @@
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/volume.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/layer/template.c
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/filesystem/SimpleInitFileSystem/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/layer/zip.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/oper.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/file.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/layer/uefi.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/string.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/drivers.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/layer/overlay.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/SimpleInitFileSystem.inf
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/internal.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/layer/assets.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/volume/uefi.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/locked.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/filesystem/utils.c

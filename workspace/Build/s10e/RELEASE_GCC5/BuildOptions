@@ -1,0 +1,4 @@
+gCommandLineDefines: {'FIRMWARE_VER': 'c000354', 'USE_UART': '0', 'FIX_CLANG': '0', 'NO_EXCEPTION_DISPLAY': '0', 'FD_BASE': '0x90000000', 'FD_SIZE': '0x00700000', 'ENABLE_LINUX_UTILS': '', 'ARCH': 'AARCH64'}
+BuildOptionPcd: []
+Active Platform: /home/vola/edk2-exynos/Platform/Samsung/exynos9820/s10e.dsc
+Flash Image Definition: /home/vola/edk2-exynos/Platform/Samsung/exynos9820/exynos9820.fdf

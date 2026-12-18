@@ -1,0 +1,15 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/locate/SimpleInitLocate/OUTPUT/disk.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/locate/SimpleInitLocate/OUTPUT/fs.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/locate/SimpleInitLocate/OUTPUT/gpt.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/locate/SimpleInitLocate/OUTPUT/locate.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/locate/SimpleInitLocate/OUTPUT/locates.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/locate/SimpleInitLocate/OUTPUT/mbr.obj.deps
+
+               

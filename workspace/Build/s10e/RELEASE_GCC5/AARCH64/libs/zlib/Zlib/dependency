@@ -1,0 +1,29 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/adler32.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/compress.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/crc32.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/deflate.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/gzclose.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/gzread.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/gzwrite.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/inffast.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/inflate.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/inftrees.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/trees.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/uncompr.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/zlib/Zlib/OUTPUT/libs/zlib/zutil.obj.deps
+
+               

@@ -1,0 +1,10 @@
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/ArmLib.c
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/AArch64/ArmLibSupport.S
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/AArch64/ArmLibSupportV8.S
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/AArch64/AArch64Lib.h
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/AArch64/AArch64Support.S
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/AArch64/AArch64ArchTimerSupport.S
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/ArmBaseLib.inf
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/AArch64/AArch64Lib.c
+/home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmLib/ArmLibPrivate.h

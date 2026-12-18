@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/2a24787e-e09c-43ce-b5cf-d03066f6092fLinuxSimpleMassStorage/2a24787e-e09c-43ce-b5cf-d03066f6092fSEC1.1.pe32 /home/vola/edk2-exynos/Platform/EFI_Binaries/Applications/LinuxSimpleMassStorage/LinuxSimpleMassStorage.efi

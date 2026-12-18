@@ -1,0 +1,10 @@
+-I/home/vola/edk2-exynos/Platform/RenegadePkg/Drivers/KernelErrataPatcher
+-I/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Platform/RenegadePkg/Drivers/KernelErrataPatcher/KernelErrataPatcher/DEBUG
+-I/home/vola/edk2-exynos/Common/edk2/EmbeddedPkg
+-I/home/vola/edk2-exynos/Common/edk2/EmbeddedPkg/Include
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Include
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Test/UnitTest/Include
+-I/home/vola/edk2-exynos/Common/edk2/MdePkg/Include/AArch64
+-I/home/vola/edk2-exynos/Common/edk2/MdeModulePkg
+-I/home/vola/edk2-exynos/Common/edk2/MdeModulePkg/Include

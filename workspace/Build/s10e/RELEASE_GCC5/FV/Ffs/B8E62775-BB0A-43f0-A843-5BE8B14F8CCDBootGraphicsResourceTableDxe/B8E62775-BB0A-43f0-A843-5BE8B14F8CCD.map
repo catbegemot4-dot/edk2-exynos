@@ -1,0 +1,1211 @@
+Для удовлетворения ссылок на файл (символ) включён член архива
+
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib/OUTPUT/CompilerIntrinsicsLib.lib(memcpy.obj)
+                              /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a (memcpy)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib/OUTPUT/CompilerIntrinsicsLib.lib(memset.obj)
+                              /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a (memset)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDriverEntryPoint/UefiDriverEntryPoint/OUTPUT/UefiDriverEntryPoint.lib(DriverEntryPoint.obj)
+                              (_ModuleEntryPoint)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseStackCheckLib/BaseStackCheckLib/OUTPUT/BaseStackCheckLib.lib(BaseStackCheckGcc.obj)
+                              /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a (__stack_chk_fail)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe/OUTPUT/BootGraphicsResourceTableDxe.lib(AutoGen.obj)
+                              DriverEntryPoint.obj (symbol from plugin) (ProcessLibraryConstructorList)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe/OUTPUT/BootGraphicsResourceTableDxe.lib(BootGraphicsResourceTableDxe.obj)
+                              AutoGen.obj (symbol from plugin) (BootGraphicsDxeEntryPoint)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(ZeroMemWrapper.obj)
+                              BootGraphicsResourceTableDxe.obj (symbol from plugin) (ZeroMem)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(CopyMemWrapper.obj)
+                              BootGraphicsResourceTableDxe.obj (symbol from plugin) (CopyMem)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(MemLibGeneric.obj)
+                              ZeroMemWrapper.obj (symbol from plugin) (InternalMemZeroMem)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(CopyMem.obj)
+                              CopyMemWrapper.obj (symbol from plugin) (InternalMemCopyMem)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(SetMem.obj)
+                              MemLibGeneric.obj (symbol from plugin) (InternalMemSetMem)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CheckSum.obj)
+                              BootGraphicsResourceTableDxe.obj (symbol from plugin) (CalculateCheckSum8)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(LShiftU64.obj)
+                              SetMem.obj (symbol from plugin) (LShiftU64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuDeadLoop.obj)
+                              BaseStackCheckGcc.obj (symbol from plugin) (CpuDeadLoop)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(Unaligned.obj)
+                              BootGraphicsResourceTableDxe.obj (symbol from plugin) (WriteUnaligned64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(Math64.obj)
+                              LShiftU64.obj (symbol from plugin) (InternalMathLShiftU64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+                              CpuDeadLoop.obj (symbol from plugin) (CpuPause)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+                              BaseStackCheckGcc.obj (symbol from plugin) (CpuBreakpoint)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwapBytes32.obj)
+                              Math64.obj (symbol from plugin) (SwapBytes32)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwapBytes16.obj)
+                              SwapBytes32.obj (symbol from plugin) (SwapBytes16)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(RShiftU64.obj)
+                              Unaligned.obj (symbol from plugin) (RShiftU64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseDebugLibSerialPort/BaseDebugLibSerialPort/OUTPUT/BaseDebugLibSerialPort.lib(DebugLib.obj)
+                              AutoGen.obj (symbol from plugin) (BaseDebugLibSerialPortConstructor)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiMemoryAllocationLib/UefiMemoryAllocationLib/OUTPUT/UefiMemoryAllocationLib.lib(MemoryAllocationLib.obj)
+                              BootGraphicsResourceTableDxe.obj (symbol from plugin) (AllocateCopyPool)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib/OUTPUT/UefiRuntimeServicesTableLib.lib(UefiRuntimeServicesTableLib.obj)
+                              AutoGen.obj (symbol from plugin) (UefiRuntimeServicesTableLibConstructor)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiBootServicesTableLib/UefiBootServicesTableLib/OUTPUT/UefiBootServicesTableLib.lib(UefiBootServicesTableLib.obj)
+                              AutoGen.obj (symbol from plugin) (UefiBootServicesTableLibConstructor)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiLib/UefiLib/OUTPUT/UefiLib.lib(UefiLib.obj)
+                              AutoGen.obj (symbol from plugin) (UefiLibConstructor)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/DxeHobLib/DxeHobLib/OUTPUT/DxeHobLib.lib(HobLib.obj)
+                              AutoGen.obj (symbol from plugin) (HobLibConstructor)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib/OUTPUT/BaseSafeIntLib.lib(SafeIntLib64.obj)
+                              BootGraphicsResourceTableDxe.obj (symbol from plugin) (SafeUintnToUint32)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib/OUTPUT/BaseSafeIntLib.lib(SafeIntLib.obj)
+                              SafeIntLib64.obj (symbol from plugin) (SafeInt32ToUint64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/BaseBmpSupportLib/BaseBmpSupportLib/OUTPUT/BaseBmpSupportLib.lib(BmpSupportLib.obj)
+                              BootGraphicsResourceTableDxe.obj (symbol from plugin) (TranslateGopBltToBmp)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(SetMemWrapper.obj)
+                              DebugLib.obj (symbol from plugin) (SetMem)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(MemLibGuid.obj)
+                              UefiLib.obj (symbol from plugin) (CompareGuid)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib(SetMem64Wrapper.obj)
+                              SetMemWrapper.obj (symbol from plugin) (SetMem64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(MultU64x64.obj)
+                              SafeIntLib.obj (symbol from plugin) (MultU64x64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(MultS64x64.obj)
+                              SafeIntLib.obj (symbol from plugin) (MultS64x64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(String.obj)
+                              UefiLib.obj (symbol from plugin) (StrSize)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SafeString.obj)
+                              String.obj (symbol from plugin) (StrDecimalToUintnS)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(MultU64x32.obj)
+                              SafeString.obj (symbol from plugin) (MultU64x32)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(DivU64x32.obj)
+                              SafeString.obj (symbol from plugin) (DivU64x32)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseDebugPrintErrorLevelLib/BaseDebugPrintErrorLevelLib/OUTPUT/BaseDebugPrintErrorLevelLib.lib(BaseDebugPrintErrorLevelLib.obj)
+                              DebugLib.obj (symbol from plugin) (GetDebugPrintErrorLevel)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BasePrintLib/BasePrintLib/OUTPUT/BasePrintLib.lib(PrintLib.obj)
+                              DebugLib.obj (symbol from plugin) (AsciiVSPrint)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BasePrintLib/BasePrintLib/OUTPUT/BasePrintLib.lib(PrintLibInternal.obj)
+                              PrintLib.obj (symbol from plugin) (BasePrintLibConvertValueToStringS)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Library/FrameBufferSerialPortLib/FrameBufferSerialPortLib/OUTPUT/FrameBufferSerialPortLib.lib(FrameBufferSerialPortLib.obj)
+                              DebugLib.obj (symbol from plugin) (SerialPortInitialize)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib/OUTPUT/UefiDevicePathLib.lib(DevicePathUtilities.obj)
+                              UefiLib.obj (symbol from plugin) (DevicePathType)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib/OUTPUT/UefiDevicePathLib.lib(DevicePathUtilitiesDxeSmm.obj)
+                              DevicePathUtilities.obj (symbol from plugin) (DevicePathFromHandle)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib/OUTPUT/UefiDevicePathLib.lib(UefiDevicePathLib.obj)
+                              DevicePathUtilities.obj (symbol from plugin) (GetDevicePathSize)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib/OUTPUT/UefiDevicePathLib.lib(DevicePathToText.obj)
+                              UefiDevicePathLib.obj (symbol from plugin) (UefiDevicePathLibConvertDeviceNodeToText)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib/OUTPUT/UefiDevicePathLib.lib(DevicePathFromText.obj)
+                              UefiDevicePathLib.obj (symbol from plugin) (UefiDevicePathLibConvertTextToDeviceNode)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwapBytes64.obj)
+                              DevicePathFromText.obj (symbol from plugin) (SwapBytes64)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(DivU64x32Remainder.obj)
+                              PrintLibInternal.obj (symbol from plugin) (DivU64x32Remainder)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+                              FrameBufferSerialPortLib.obj (symbol from plugin) (ArmGetInterruptState)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+                              FrameBufferSerialPortLib.obj (symbol from plugin) (ArmEnableInterrupts)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmCacheMaintenanceLib/ArmCacheMaintenanceLib/OUTPUT/ArmCacheMaintenanceLib.lib(ArmCacheMaintenanceLib.obj)
+                              FrameBufferSerialPortLib.obj (symbol from plugin) (WriteBackInvalidateDataCacheRange)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLib.obj)
+                              ArmCacheMaintenanceLib.obj (symbol from plugin) (ArmDataCacheLineLength)
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+                              ArmCacheMaintenanceLib.obj (symbol from plugin) (ArmInvalidateDataCacheEntryByMVA)
+
+Merging object attributes
+
+
+Merging program properties
+
+
+Отброшенные входные разделы
+
+ .text          0x0000000000000000       0x10 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .data          0x0000000000000000        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .bss           0x0000000000000000        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .text          0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text._DriverUnloadHandler
+                0x0000000000000000       0x14 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .rodata.DebugAssert.str1.8
+                0x0000000000000000       0x38 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.DebugAssert
+                0x0000000000000000       0x58 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.AsciiSPrint
+                0x0000000000000000       0x60 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.memcpy   0x0000000000000000       0x2c /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.__memset
+                0x0000000000000000       0x28 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .rodata.__stack_chk_fail.str1.8
+                0x0000000000000000       0x2e /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.__stack_chk_fail
+                0x0000000000000000       0x48 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.__stack_chk_guard
+                0x0000000000000000        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+ .debug_info    0x0000000000000000       0xa3 /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x76 /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+ .debug_str     0x0000000000000000      0x294 /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x17e /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+ .debug_info    0x0000000000000000       0xc2 /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x8e /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+ .debug_str     0x0000000000000000      0x2af /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x17e /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+ .debug_info    0x0000000000000000       0x8f /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x5d /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+ .debug_line    0x0000000000000000       0x43 /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+ .debug_str     0x0000000000000000      0x285 /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x13a /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+ .debug_info    0x0000000000000000      0x17f /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xd4 /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+ .debug_line    0x0000000000000000       0x56 /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+ .debug_str     0x0000000000000000      0x2f1 /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x1bd /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+ .debug_info    0x0000000000000000      0x119 /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xbe /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+ .debug_line    0x0000000000000000       0x51 /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+ .debug_str     0x0000000000000000      0x2d7 /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x1b1 /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+ .debug_info    0x0000000000000000       0xbb /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x7f /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+ .debug_str     0x0000000000000000      0x2a7 /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x17c /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+ .debug_info    0x0000000000000000       0xc6 /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x8e /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+ .debug_line    0x0000000000000000       0x48 /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+ .debug_str     0x0000000000000000      0x2bb /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x14b /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+ .debug_info    0x0000000000000000      0x110 /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0xb8 /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+ .debug_line    0x0000000000000000       0x51 /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+ .debug_str     0x0000000000000000      0x2de /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x18e /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+ .debug_info    0x0000000000000000       0xb8 /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x8e /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+ .debug_line    0x0000000000000000       0x4c /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+ .debug_str     0x0000000000000000      0x2e1 /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x242 /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+ .debug_info    0x0000000000000000      0x6b1 /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x1ec /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+ .debug_line    0x0000000000000000       0x7b /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+ .debug_str     0x0000000000000000      0x726 /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x309 /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+ .debug_info    0x0000000000000000      0xe39 /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x19c /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+ .debug_line    0x0000000000000000       0x71 /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+ .debug_str     0x0000000000000000      0xd10 /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x2b6 /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+ .debug_info    0x0000000000000000      0x3fc /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x11a /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+ .debug_line    0x0000000000000000       0x51 /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+ .debug_str     0x0000000000000000      0x645 /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x1ca /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+ .debug_info    0x0000000000000000     0x25d1 /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x2c5 /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+ .debug_line    0x0000000000000000       0xa5 /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+ .debug_str     0x0000000000000000     0x14ef /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x3f5 /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+ .debug_info    0x0000000000000000     0x2edc /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+ .debug_abbrev  0x0000000000000000      0x2aa /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+ .debug_line    0x0000000000000000       0x9b /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+ .debug_str     0x0000000000000000     0x1eb4 /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x3e3 /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+ .debug_info    0x0000000000000000       0xa5 /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+ .debug_abbrev  0x0000000000000000       0x7b /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+ .debug_line    0x0000000000000000       0x48 /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+ .debug_str     0x0000000000000000      0x29d /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+ .debug_line_str
+                0x0000000000000000      0x14d /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+ .comment       0x0000000000000000       0x13 /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+ .note.gnu.property
+                0x0000000000000000        0x0 /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+ .text          0x0000000000000000       0x30 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+ .data          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+ .bss           0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(SwitchStack.obj)
+ .text          0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+ .data          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+ .bss           0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib(CpuBreakpoint.obj)
+ .text          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .data          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .bss           0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmReadMidr
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmGetFiqState
+                0x0000000000000000       0x10 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmWriteCpacr
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmWriteAuxCr
+                0x0000000000000000       0x28 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmReadAuxCr
+                0x0000000000000000       0x28 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmSetTTBR0
+                0x0000000000000000       0x34 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmGetTTBR0BaseAddress
+                0x0000000000000000       0x30 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmGetTCR
+                0x0000000000000000       0x34 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmSetTCR
+                0x0000000000000000       0x34 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmGetMAIR
+                0x0000000000000000       0x34 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmSetMAIR
+                0x0000000000000000       0x34 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmUpdateTranslationTableEntry
+                0x0000000000000000       0x54 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmInvalidateTlb
+                0x0000000000000000       0x38 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmWriteCptr
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmWriteScr
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmWriteMVBar
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmCallWFE
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmCallSEV
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmReadCpuActlr
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmWriteCpuActlr
+                0x0000000000000000       0x10 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmReadSctlr
+                0x0000000000000000       0x30 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmWriteSctlr
+                0x0000000000000000       0x30 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text.ArmGetPhysicalAddressBits
+                0x0000000000000000       0x24 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+ .text          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .data          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .bss           0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmIsMpCore
+                0x0000000000000000       0x14 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmEnableAsynchronousAbort
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmDisableAsynchronousAbort
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmEnableIrq
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmDisableIrq
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmEnableFiq
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmDisableFiq
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ArmDisableAllExceptions
+                0x0000000000000000        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ReadCCSIDR
+                0x0000000000000000       0x10 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text.ReadCLIDR
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+ .text          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .data          0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .bss           0x0000000000000000        0x0 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateDataCacheEntryByMVA
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanDataCacheEntryByMVA
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanDataCacheEntryToPoUByMVA
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateInstructionCacheEntryToPoUByMVA
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateDataCacheEntryBySetWay
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanInvalidateDataCacheEntryBySetWay
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCleanDataCacheEntryBySetWay
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInvalidateInstructionCache
+                0x0000000000000000       0x10 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableMmu
+                0x0000000000000000       0x88 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableMmu
+                0x0000000000000000       0x74 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableCachesAndMmu
+                0x0000000000000000       0x6c /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmMmuEnabled
+                0x0000000000000000       0x34 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableDataCache
+                0x0000000000000000       0x68 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableDataCache
+                0x0000000000000000       0x68 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableInstructionCache
+                0x0000000000000000       0x68 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableInstructionCache
+                0x0000000000000000       0x68 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableAlignmentCheck
+                0x0000000000000000       0x58 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableAlignmentCheck
+                0x0000000000000000       0x68 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableStackAlignmentCheck
+                0x0000000000000000       0x58 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableStackAlignmentCheck
+                0x0000000000000000       0x68 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableBranchPrediction
+                0x0000000000000000        0x4 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDisableBranchPrediction
+                0x0000000000000000        0x4 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.AArch64AllDataCachesOperation
+                0x0000000000000000       0xa8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmDataMemoryBarrier
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmInstructionSynchronizationBarrier
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteVBar
+                0x0000000000000000       0x34 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadVBar
+                0x0000000000000000       0x30 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmEnableVFP
+                0x0000000000000000       0x64 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmCallWFI
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Mmfr2
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadMpidr
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadTpidrurw
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteTpidrurw
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmIsArchTimerImplemented
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadIdAA64Pfr0
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteHcr
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadHcr
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadCurrentEL
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmReadCntHctl
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+ .text.ArmWriteCntHctl
+                0x0000000000000000        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+
+Настройки памяти
+
+Имя           Происхождение Длина         Атрибуты
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Сценарий компоновщика и карта памяти
+
+LOAD /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+START GROUP
+LOAD /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+LOAD /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccTXMnOr.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccNkebWs.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccup6j5W.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc5TUPL2.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc5C4RMg.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccAA1yhi.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cco9qEWh.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccdfBi8w.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cc6Z9WI1.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccQbEG09.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccpw0UaA.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccoJvCiw.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccI5jHq5.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccutQmoz.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccp7hbtG.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+LOAD /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe/OUTPUT/BootGraphicsResourceTableDxe.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/DxePcdLib/DxePcdLib/OUTPUT/DxePcdLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseMemoryLib/BaseMemoryLib/OUTPUT/BaseMemoryLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseLib/BaseLib/OUTPUT/BaseLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/RegisterFilterLibNull/RegisterFilterLibNull/OUTPUT/FilterLibNull.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmCacheMaintenanceLib/ArmCacheMaintenanceLib/OUTPUT/ArmCacheMaintenanceLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsic/OUTPUT/BaseIoLibIntrinsic.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/CompilerIntrinsicsLib/CompilerIntrinsicsLib/OUTPUT/CompilerIntrinsicsLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseDebugPrintErrorLevelLib/BaseDebugPrintErrorLevelLib/OUTPUT/BaseDebugPrintErrorLevelLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BasePrintLib/BasePrintLib/OUTPUT/BasePrintLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Library/FrameBufferSerialPortLib/FrameBufferSerialPortLib/OUTPUT/FrameBufferSerialPortLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseDebugLibSerialPort/BaseDebugLibSerialPort/OUTPUT/BaseDebugLibSerialPort.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiMemoryAllocationLib/UefiMemoryAllocationLib/OUTPUT/UefiMemoryAllocationLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib/OUTPUT/UefiRuntimeServicesTableLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib/OUTPUT/UefiDevicePathLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiBootServicesTableLib/UefiBootServicesTableLib/OUTPUT/UefiBootServicesTableLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiLib/UefiLib/OUTPUT/UefiLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/DxeHobLib/DxeHobLib/OUTPUT/DxeHobLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib/OUTPUT/BaseSafeIntLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/UefiDriverEntryPoint/UefiDriverEntryPoint/OUTPUT/UefiDriverEntryPoint.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Library/BaseBmpSupportLib/BaseBmpSupportLib/OUTPUT/BaseBmpSupportLib.lib
+LOAD /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdePkg/Library/BaseStackCheckLib/BaseStackCheckLib/OUTPUT/BaseStackCheckLib.lib
+END GROUP
+                0x0000000000000228                . = PECOFF_HEADER_SIZE
+
+.gnu.version_d  0x0000000000000228        0x0
+ .gnu.version_d
+                0x0000000000000228        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+
+.gnu.version    0x0000000000000228        0x0
+ .gnu.version   0x0000000000000228        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+
+.gnu.version_r  0x0000000000000228        0x0
+ .gnu.version_r
+                0x0000000000000228        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+
+.text           0x0000000000001000     0x2e00
+ *(.text .text.* .stub .gnu.linkonce.t.*)
+ .text.DebugPrintEnabled
+                0x0000000000001000       0x14 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.InternalAllocatePool
+                0x0000000000001014       0x34 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.AsciiStrnLenS
+                0x0000000000001048       0x5c /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.BasePrintLibFillBuffer
+                0x00000000000010a4       0x50 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.FbConFlush
+                0x00000000000010f4       0x60 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.SerialPortWrite
+                0x0000000000001154      0x3e4 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.CopyMem  0x0000000000001538      0x240 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.LShiftU64
+                0x0000000000001778       0x14 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.ZeroMem  0x000000000000178c       0xe0 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.AllocateZeroPool
+                0x000000000000186c       0x34 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.ReadUnaligned16
+                0x00000000000018a0       0x34 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.WriteUnaligned16
+                0x00000000000018d4       0x24 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.ReadUnaligned32
+                0x00000000000018f8       0x30 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.WriteUnaligned32
+                0x0000000000001928       0x34 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.ReadUnaligned64
+                0x000000000000195c       0x40 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.RShiftU64
+                0x000000000000199c       0x14 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.SafeUintnMult
+                0x00000000000019b0      0x118 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.AsciiStrLen
+                0x0000000000001ac8       0x34 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.StrnLenS
+                0x0000000000001afc       0x5c /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.BasePrintLibSPrintMarker
+                0x0000000000001b58     0x1218 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.DebugPrint
+                0x0000000000002d70       0xa4 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.GetBootLogo2
+                0x0000000000002e14       0xbc /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.FreePool
+                0x0000000000002ed0       0x20 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.BgrtReadyToBootEventNotify
+                0x0000000000002ef0      0x4ac /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.SetBootLogo2
+                0x000000000000339c      0x170 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.SetBootLogo
+                0x000000000000350c       0x1c /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text.BasePrintLibSPrint
+                0x0000000000003528       0x4c /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .text._ModuleEntryPoint
+                0x0000000000003574      0x26c /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+                0x0000000000003574                _ModuleEntryPoint
+ .text.ArmCacheInfo
+                0x00000000000037e0        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+                0x00000000000037e0                ArmCacheInfo
+ .text.ArmGetInterruptState
+                0x00000000000037e8       0x10 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupport.obj)
+                0x00000000000037e8                ArmGetInterruptState
+ .text.ArmEnableInterrupts
+                0x00000000000037f8        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+                0x00000000000037f8                ArmEnableInterrupts
+ .text.ArmDisableInterrupts
+                0x0000000000003804        0xc /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(ArmLibSupportV8.obj)
+                0x0000000000003804                ArmDisableInterrupts
+ .text.ArmCleanInvalidateDataCacheEntryByMVA
+                0x0000000000003810        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+                0x0000000000003810                ArmCleanInvalidateDataCacheEntryByMVA
+ .text.ArmDataSynchronizationBarrier
+                0x0000000000003818        0x8 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmLib/ArmBaseLib/OUTPUT/ArmBaseLib.lib(AArch64Support.obj)
+                0x0000000000003818                ArmDataSynchronizationBarrier
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.BasePrintLibSPrintMarker.str1.8
+                0x0000000000003820      0x13d /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+                                         0x9d (размер перед ослаблением)
+ *fill*         0x000000000000395d        0x3 
+ .rodata.BasePrintLibSPrintMarker
+                0x0000000000003960       0xde /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .rodata.GetBootLogo2.str1.8
+                0x0000000000003a3e        0x0 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+                                         0x42 (размер перед ослаблением)
+ .rodata.BgrtReadyToBootEventNotify.str1.8
+                0x0000000000003a3e        0x0 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+                                         0x4d (размер перед ослаблением)
+ *fill*         0x0000000000003a3e        0x2 
+ .rodata.mHexStr
+                0x0000000000003a40       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .rodata.mWarningString
+                0x0000000000003a50       0x96 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *fill*         0x0000000000003ae6        0x2 
+ .rodata.mErrorString
+                0x0000000000003ae8      0x2b5 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *fill*         0x0000000000003d9d        0x3 
+ .rodata.mBmpImageHeaderTemplate
+                0x0000000000003da0       0x36 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *fill*         0x0000000000003dd6        0x2 
+ .rodata._gPcd_FixedAtBuild_PcdAcpiDefaultOemId
+                0x0000000000003dd8        0x7 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *(.got .got.*)
+ *fill*         0x0000000000003ddf        0x1 
+ .got           0x0000000000003de0        0x8 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+                0x0000000000003de0                _GLOBAL_OFFSET_TABLE_
+ .got.plt       0x0000000000003de8       0x18 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ *:AutoGen.obj(.data.g*Guid)
+
+.plt            0x0000000000003e00        0x0
+ .plt           0x0000000000003e00        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+
+.data           0x0000000000004000      0x450
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data.rel.ro   0x0000000000004000        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .data.font5x12
+                0x0000000000004000      0x300 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.gEfiAcpiTableProtocolGuid
+                0x0000000000004300       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.gEfiHobListGuid
+                0x0000000000004310       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.gEfiEventReadyToBootGuid
+                0x0000000000004320       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.mBootLogo2ProtocolTemplate
+                0x0000000000004330       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.gEdkiiBootLogo2ProtocolGuid
+                0x0000000000004340       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.mBootLogoProtocolTemplate
+                0x0000000000004350        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.gEfiBootLogoProtocolGuid
+                0x0000000000004358       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .data.mBootGraphicsResourceTableTemplate
+                0x0000000000004368       0x38 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *(.bss .bss.*)
+ .bss.mBootGraphicsResourceTableKey
+                0x00000000000043a0        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mAcpiBgrtInstalled
+                0x00000000000043a8        0x1 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *fill*         0x00000000000043a9        0x7 
+ .bss.mLogoHeight
+                0x00000000000043b0        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mLogoWidth
+                0x00000000000043b8        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mLogoDestY
+                0x00000000000043c0        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mLogoDestX
+                0x00000000000043c8        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mLogoBltBuffer
+                0x00000000000043d0        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mAcpiBgrtBufferChanged
+                0x00000000000043d8        0x1 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mAcpiBgrtStatusChanged
+                0x00000000000043d9        0x1 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mIsLogoValid
+                0x00000000000043da        0x1 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *fill*         0x00000000000043db        0x5 
+ .bss.m_Color   0x00000000000043e0       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.m_MaxPosition
+                0x00000000000043f0       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.m_Position
+                0x0000000000004400       0x10 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.m_Initialized
+                0x0000000000004410        0x1 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ *fill*         0x0000000000004411        0x7 
+ .bss.gRT       0x0000000000004418        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.gImageHandle
+                0x0000000000004420        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mHobList  0x0000000000004428        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mBootGraphicsReadyToBootEvent
+                0x0000000000004430        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.mBootLogoHandle
+                0x0000000000004438        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.gBS       0x0000000000004440        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .bss.gST       0x0000000000004448        0x8 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+
+.dynbss         0x0000000000004450        0x0
+ .dynbss        0x0000000000004450        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+
+.eh_frame
+ *(.eh_frame)
+
+.rela           0x0000000000004450       0x48
+ *(.rela .rela.*)
+ .rela.got      0x0000000000004450        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .rela.plt      0x0000000000004450        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .rela.bss      0x0000000000004450        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .rela.data.rel.ro
+                0x0000000000004450        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .rela.ifunc    0x0000000000004450        0x0 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .rela.data.mBootLogo2ProtocolTemplate
+                0x0000000000004450       0x30 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+ .rela.data.mBootLogoProtocolTemplate
+                0x0000000000004480       0x18 /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/GccLto/liblto-aarch64.a
+
+.hii
+ *(.hii)
+
+.build-id
+ *(.note.gnu.build-id)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.interp)
+ *(.dynsym)
+ *(.dynstr)
+ *(.dynamic)
+ *(.hash .gnu.hash)
+ *(.comment)
+                0x0000000000000228                PECOFF_HEADER_SIZE = 0x228
+OUTPUT(/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/MdeModulePkg/Universal/Acpi/BootGraphicsResourceTableDxe/BootGraphicsResourceTableDxe/DEBUG/BootGraphicsResourceTableDxe.dll elf64-littleaarch64)
+LOAD linker stubs
+
+.debug_info     0x0000000000000000    0x1743b
+ .debug_info    0x0000000000000000     0x28af /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .debug_info    0x00000000000028af       0xf7 /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+                0x00000000000028af                memcpy.c.3e2cbc36
+ .debug_info    0x00000000000029a6       0xb4 /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+                0x00000000000029a6                memset.c.d1ec6ac9
+ .debug_info    0x0000000000002a5a     0x1949 /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+                0x0000000000002a5a                DriverEntryPoint.c.331a19cb
+ .debug_info    0x00000000000043a3      0x12f /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+                0x00000000000043a3                BaseStackCheckGcc.c.dda014ee
+ .debug_info    0x00000000000044d2     0x1e00 /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+                0x00000000000044d2                AutoGen.c.b26c5bae
+ .debug_info    0x00000000000062d2     0x1e53 /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+                0x00000000000062d2                BootGraphicsResourceTableDxe.c.343e6b99
+ .debug_info    0x0000000000008125      0x109 /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+                0x0000000000008125                ZeroMemWrapper.c.681c7f35
+ .debug_info    0x000000000000822e      0x11e /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+                0x000000000000822e                CopyMemWrapper.c.dfda42a0
+ .debug_info    0x000000000000834c      0x330 /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+                0x000000000000834c                MemLibGeneric.c.f8b38b92
+ .debug_info    0x000000000000867c      0x159 /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+                0x000000000000867c                CopyMem.c.943c5e8c
+ .debug_info    0x00000000000087d5      0x13b /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+                0x00000000000087d5                SetMem.c.4b02fe87
+ .debug_info    0x0000000000008910      0x426 /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+                0x0000000000008910                CheckSum.c.fc01a6f1
+ .debug_info    0x0000000000008d36      0x105 /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+                0x0000000000008d36                LShiftU64.c.13a362d1
+ .debug_info    0x0000000000008e3b      0x28d /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+                0x0000000000008e3b                Unaligned.c.0ec0cee9
+ .debug_info    0x00000000000090c8      0x2db /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+                0x00000000000090c8                Math64.c.756499e4
+ .debug_info    0x00000000000093a3      0x105 /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+                0x00000000000093a3                RShiftU64.c.22ca00fe
+ .debug_info    0x00000000000094a8      0x3d9 /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+                0x00000000000094a8                DebugLib.c.da5b3d93
+ .debug_info    0x0000000000009881     0x135e /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+                0x0000000000009881                MemoryAllocationLib.c.de35fc95
+ .debug_info    0x000000000000abdf     0x173e /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+                0x000000000000abdf                UefiRuntimeServicesTableLib.c.169f3a86
+ .debug_info    0x000000000000c31d     0x1767 /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+                0x000000000000c31d                UefiBootServicesTableLib.c.a06443b2
+ .debug_info    0x000000000000da84     0x25d1 /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+                0x000000000000da84                UefiLib.c.e22c497b
+ .debug_info    0x0000000000010055     0x20f4 /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+                0x0000000000010055                HobLib.c.aa0ad2d1
+ .debug_info    0x0000000000012149      0x4b6 /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+                0x0000000000012149                SafeIntLib64.c.c7dbdd5a
+ .debug_info    0x00000000000125ff     0x153c /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+                0x00000000000125ff                SafeIntLib.c.e19a9d74
+ .debug_info    0x0000000000013b3b      0x549 /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+                0x0000000000013b3b                BmpSupportLib.c.e8f45f92
+ .debug_info    0x0000000000014084      0x278 /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+                0x0000000000014084                MemLibGuid.c.f1923d37
+ .debug_info    0x00000000000142fc       0xbe /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+                0x00000000000142fc                MultU64x64.c.c557554f
+ .debug_info    0x00000000000143ba      0x7ae /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+                0x00000000000143ba                String.c.823ee1d9
+ .debug_info    0x0000000000014b68     0x10b5 /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+                0x0000000000014b68                SafeString.c.31caf99b
+ .debug_info    0x0000000000015c1d      0x5c4 /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+                0x0000000000015c1d                PrintLib.c.b3f73f58
+ .debug_info    0x00000000000161e1      0x7a1 /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+                0x00000000000161e1                PrintLibInternal.c.27412429
+ .debug_info    0x0000000000016982      0x5dd /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+                0x0000000000016982                FrameBufferSerialPortLib.c.12bd7957
+ .debug_info    0x0000000000016f5f      0x126 /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+                0x0000000000016f5f                DivU64x32Remainder.c.7167399b
+ .debug_info    0x0000000000017085      0x260 /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+                0x0000000000017085                ArmCacheMaintenanceLib.c.2ecb606e
+ .debug_info    0x00000000000172e5      0x156 /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+                0x00000000000172e5                ArmLib.c.b146df52
+
+.debug_abbrev   0x0000000000000000     0x324f
+ .debug_abbrev  0x0000000000000000      0x1c2 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .debug_abbrev  0x00000000000001c2       0xb0 /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+ .debug_abbrev  0x0000000000000272       0x7d /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+ .debug_abbrev  0x00000000000002ef      0x25a /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+ .debug_abbrev  0x0000000000000549       0xf9 /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+ .debug_abbrev  0x0000000000000642      0x2d3 /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+ .debug_abbrev  0x0000000000000915      0x2cc /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+ .debug_abbrev  0x0000000000000be1       0xbe /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+ .debug_abbrev  0x0000000000000c9f       0xc4 /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+ .debug_abbrev  0x0000000000000d63       0xf6 /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+ .debug_abbrev  0x0000000000000e59       0x95 /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+ .debug_abbrev  0x0000000000000eee       0xa7 /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+ .debug_abbrev  0x0000000000000f95      0x14e /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+ .debug_abbrev  0x00000000000010e3       0xb8 /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+ .debug_abbrev  0x000000000000119b       0xd5 /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+ .debug_abbrev  0x0000000000001270       0xd6 /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+ .debug_abbrev  0x0000000000001346       0xb8 /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+ .debug_abbrev  0x00000000000013fe      0x1a2 /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+ .debug_abbrev  0x00000000000015a0      0x271 /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+ .debug_abbrev  0x0000000000001811      0x1d7 /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+ .debug_abbrev  0x00000000000019e8      0x207 /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+ .debug_abbrev  0x0000000000001bef      0x2f7 /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+ .debug_abbrev  0x0000000000001ee6      0x2d3 /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+ .debug_abbrev  0x00000000000021b9       0xd6 /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+ .debug_abbrev  0x000000000000228f       0xf7 /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+ .debug_abbrev  0x0000000000002386      0x1c3 /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+ .debug_abbrev  0x0000000000002549      0x10d /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+ .debug_abbrev  0x0000000000002656       0x8c /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+ .debug_abbrev  0x00000000000026e2      0x15d /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+ .debug_abbrev  0x000000000000283f      0x1cd /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+ .debug_abbrev  0x0000000000002a0c      0x178 /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+ .debug_abbrev  0x0000000000002b84      0x1d4 /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+ .debug_abbrev  0x0000000000002d58      0x24c /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+ .debug_abbrev  0x0000000000002fa4       0xb8 /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+ .debug_abbrev  0x000000000000305c       0xfe /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+ .debug_abbrev  0x000000000000315a       0xf5 /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+
+.debug_loclists
+                0x0000000000000000     0x49b9
+ .debug_loclists
+                0x0000000000000000     0x49b9 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+
+.debug_aranges  0x0000000000000000      0x240
+ .debug_aranges
+                0x0000000000000000      0x240 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+
+.debug_rnglists
+                0x0000000000000000      0x2c4
+ .debug_rnglists
+                0x0000000000000000      0x2c4 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+
+.debug_line     0x0000000000000000     0x3467
+ .debug_line    0x0000000000000000     0x269b /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+ .debug_line    0x000000000000269b       0x3a /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+ .debug_line    0x00000000000026d5       0x3a /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+ .debug_line    0x000000000000270f       0x93 /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+ .debug_line    0x00000000000027a2       0x5a /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+ .debug_line    0x00000000000027fc       0x93 /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+ .debug_line    0x000000000000288f       0xcc /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+ .debug_line    0x000000000000295b       0x51 /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+ .debug_line    0x00000000000029ac       0x51 /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+ .debug_line    0x00000000000029fd       0x48 /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+ .debug_line    0x0000000000002a45       0x43 /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+ .debug_line    0x0000000000002a88       0x4c /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+ .debug_line    0x0000000000002ad4       0x4c /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+ .debug_line    0x0000000000002b20       0x51 /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+ .debug_line    0x0000000000002b71       0x51 /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+ .debug_line    0x0000000000002bc2       0x4c /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+ .debug_line    0x0000000000002c0e       0x51 /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+ .debug_line    0x0000000000002c5f       0x77 /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+ .debug_line    0x0000000000002cd6       0x7b /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+ .debug_line    0x0000000000002d51       0x7b /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+ .debug_line    0x0000000000002dcc       0x80 /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+ .debug_line    0x0000000000002e4c       0xb1 /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+ .debug_line    0x0000000000002efd       0x9c /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+ .debug_line    0x0000000000002f99       0x55 /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+ .debug_line    0x0000000000002fee       0x55 /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+ .debug_line    0x0000000000003043       0x76 /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+ .debug_line    0x00000000000030b9       0x5a /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+ .debug_line    0x0000000000003113       0x48 /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+ .debug_line    0x000000000000315b       0x63 /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+ .debug_line    0x00000000000031be       0x6d /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+ .debug_line    0x000000000000322b       0x5f /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+ .debug_line    0x000000000000328a       0x6d /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+ .debug_line    0x00000000000032f7       0x7e /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+ .debug_line    0x0000000000003375       0x51 /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+ .debug_line    0x00000000000033c6       0x55 /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+ .debug_line    0x000000000000341b       0x4c /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+
+.debug_str      0x0000000000000000     0x52b6
+ .debug_str     0x0000000000000000     0x52b6 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+                                        0x276 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+                                        0x288 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+                                        0x27c (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+                                       0x1530 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+                                        0x338 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+                                       0x1e33 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+                                       0x199f (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+                                        0x2cf (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+                                        0x2e7 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+                                        0x3d3 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+                                        0x30c (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+                                        0x2e3 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+                                        0x3db (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+                                        0x2d4 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+                                        0x38b (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+                                        0x421 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+                                        0x2d4 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+                                        0x55a (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+                                        0xfcd (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+                                       0x138d (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+                                       0x1397 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+                                       0x1c7c (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+                                       0x1995 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+                                        0x48c (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+                                        0x9a9 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+                                        0x561 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+                                        0x3be (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+                                        0x2b4 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+                                        0x74b (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+                                        0x897 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+                                        0x4e3 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+                                        0x6e5 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+                                        0x72a (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+                                        0x2f4 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+                                        0x526 (размер перед ослаблением)
+ .debug_str     0x00000000000052b6        0x0 /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+                                        0x362 (размер перед ослаблением)
+
+.debug_line_str
+                0x0000000000000000     0x2252
+ .debug_line_str
+                0x0000000000000000     0x2252 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o
+                                        0x924 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccziDIBA.debug.temp.o
+                                        0x11e (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccrGy1uy.debug.temp.o
+                                        0x11e (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccbAicBZ.debug.temp.o
+                                        0x389 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccW4L7g2.debug.temp.o
+                                        0x241 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccOAkW0U.debug.temp.o
+                                        0x3f2 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cck2EzzC.debug.temp.o
+                                        0x537 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cckZRNSy.debug.temp.o
+                                        0x1af (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc5inuwX.debug.temp.o
+                                        0x1af (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc8ITbqa.debug.temp.o
+                                        0x168 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccgtZ4T5.debug.temp.o
+                                        0x14a (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccMGa4fR.debug.temp.o
+                                        0x18c (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccErH69a.debug.temp.o
+                                        0x179 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccFB15TD.debug.temp.o
+                                        0x18e (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccmDOKao.debug.temp.o
+                                        0x18d (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccxMBeAx.debug.temp.o
+                                        0x174 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccyusgKB.debug.temp.o
+                                        0x18e (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cchFktjO.debug.temp.o
+                                        0x2cb (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccrBBlv8.debug.temp.o
+                                        0x2dd (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccIRSsyS.debug.temp.o
+                                        0x2f1 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccl5mISa.debug.temp.o
+                                        0x2fa (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc8KlBet.debug.temp.o
+                                        0x38a (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccTpxU7h.debug.temp.o
+                                        0x357 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc37hKmv.debug.temp.o
+                                        0x1d8 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccTm9kwq.debug.temp.o
+                                        0x1d1 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc5chiJQ.debug.temp.o
+                                        0x2be (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc0SRxnd.debug.temp.o
+                                        0x1d8 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc0B9GYY.debug.temp.o
+                                        0x14b (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccRjK3s7.debug.temp.o
+                                        0x228 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cc0RWafi.debug.temp.o
+                                        0x253 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccohficz.debug.temp.o
+                                        0x1e4 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccHujid4.debug.temp.o
+                                        0x278 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccjvdfOu.debug.temp.o
+                                        0x385 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/cce4lGE7.debug.temp.o
+                                        0x1a0 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccUhg3Gj.debug.temp.o
+                                        0x214 (размер перед ослаблением)
+ .debug_line_str
+                0x0000000000002252        0x0 /tmp/nix-shell-198041-289323929/ccnmM0uf.debug.temp.o
+                                        0x173 (размер перед ослаблением)
+
+.debug_frame    0x0000000000000000      0x830
+ .debug_frame   0x0000000000000000      0x830 /tmp/nix-shell-198041-289323929/ccU3lrSY.ltrans0.ltrans.o

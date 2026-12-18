@@ -1,0 +1,15 @@
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/splash.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/cpu.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/bootdef.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/prober.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/lua.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/uefi_option.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/efi.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/drivers.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/reboot_uefi.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/SimpleInitBoot.inf
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/boot.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/linux.c
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/DEBUG/AutoGen.h
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/exit.c
+/home/vola/edk2-exynos/GPLDrivers/Library/SimpleInit/src/boot/efi_path.c

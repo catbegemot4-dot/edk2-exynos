@@ -1,0 +1,13 @@
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/lua.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/cpu.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/efi.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/exit.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/boot.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/linux.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/prober.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/splash.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/bootdef.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/drivers.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/efi_path.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/reboot_uefi.obj
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/src/boot/SimpleInitBoot/OUTPUT/uefi_option.obj

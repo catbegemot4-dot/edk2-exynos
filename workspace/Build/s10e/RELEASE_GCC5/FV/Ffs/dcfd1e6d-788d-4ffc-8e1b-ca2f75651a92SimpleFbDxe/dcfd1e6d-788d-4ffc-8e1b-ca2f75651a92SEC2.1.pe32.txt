@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/dcfd1e6d-788d-4ffc-8e1b-ca2f75651a92SimpleFbDxe/dcfd1e6d-788d-4ffc-8e1b-ca2f75651a92SEC2.1.pe32 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/Silicon/Samsung/ExynosPkg/Drivers/SimpleFbDxe/SimpleFbDxe/OUTPUT/SimpleFbDxe.efi

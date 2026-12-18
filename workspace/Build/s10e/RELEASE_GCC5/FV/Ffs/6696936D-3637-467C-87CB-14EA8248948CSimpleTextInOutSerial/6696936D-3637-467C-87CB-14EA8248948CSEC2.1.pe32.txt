@@ -1,0 +1,1 @@
+GenSec -s EFI_SECTION_PE32 -o /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/FV/Ffs/6696936D-3637-467C-87CB-14EA8248948CSimpleTextInOutSerial/6696936D-3637-467C-87CB-14EA8248948CSEC2.1.pe32 /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/EmbeddedPkg/SimpleTextInOutSerial/SimpleTextInOutSerial/OUTPUT/SimpleTextInOutSerial.efi

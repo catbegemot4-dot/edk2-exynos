@@ -1,0 +1,7 @@
+/home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmSmcLib/ArmSmcLib/OUTPUT/AArch64/ArmSmc.obj:  /home/vola/edk2-exynos/Common/edk2/ArmPkg/Library/ArmSmcLib/AArch64/ArmSmc.S \
+ /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Library/ArmSmcLib/ArmSmcLib/DEBUG/AutoGen.h \
+ /home/vola/edk2-exynos/Common/edk2/MdePkg/Include/Base.h \
+ /home/vola/edk2-exynos/Common/edk2/MdePkg/Include/AArch64/ProcessorBind.h \
+ /home/vola/edk2-exynos/Common/edk2/ArmPkg/Include/AsmMacroIoLibV8.h
+
+# Updated 

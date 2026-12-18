@@ -1,0 +1,7 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Drivers/TimerDxe/TimerDxe/OUTPUT/AutoGen.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/ArmPkg/Drivers/TimerDxe/TimerDxe/OUTPUT/TimerDxe.obj.deps
+
+               

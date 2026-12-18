@@ -1,0 +1,27 @@
+
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/json-c-uefi/random_seed.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/arraylist.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/debug.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/json_c_version.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/json_object.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/json_object_iterator.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/json_tokener.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/json_util.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/json_visit.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/linkhash.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/printbuf.obj.deps
+
+-include /home/vola/edk2-exynos/workspace/Build/s10e/RELEASE_GCC5/AARCH64/libs/json-c/JSONC/OUTPUT/libs/json-c/strerror_override.obj.deps
+
+               
