@@ -56,14 +56,21 @@
   gSimpleInitTokenSpaceGuid.PcdLoggerdUseConsole|FALSE
 
 [LibraryClasses.common]
+  ResetSystemLib|Silicon/Samsung/Exynos9820Pkg/Library/ResetSystemLib/ResetSystemLib.inf
+  HwResetSystemLib|Silicon/Samsung/Exynos9820Pkg/Library/ResetSystemLib/ResetSystemLib.inf
   KeypadDeviceImplLib|Silicon/Samsung/Exynos9820Pkg/Library/KeypadDeviceImplLib/KeypadDeviceImplLib.inf
   PlatformMemoryMapLib|Silicon/Samsung/Exynos9820Pkg/Library/PlatformMemoryMapLib/PlatformMemoryMapLib.inf
   PlatformPeiLib|Silicon/Samsung/Exynos9820Pkg/Library/PlatformPeiLib/PlatformPeiLib.inf
   PlatformPrePiLib|Silicon/Samsung/Exynos9820Pkg/Library/PlatformPrePiLib/PlatformPrePiLib.inf
-  ExynosUfsLib|Silicon/Samsung/Exynos9820Pkg/Library/ExynosUfsLib/ExynosUfsLib.inf
+# #   ExynosUfsLib|Silicon/Samsung/Exynos9820Pkg/Library/ExynosUfsLib/ExynosUfsLib.inf
   
   MsPlatformDevicesLib|Silicon/Samsung/Exynos9820Pkg/Library/MsPlatformDevicesLib/MsPlatformDevicesLib.inf
   SOCSmbiosInfoLib|Silicon/Samsung/Exynos9820Pkg/Library/SOCSmbiosInfoLib/SOCSmbiosInfoLib.inf
 
   [Components.common]
-  Silicon/Samsung/Exynos9820Pkg/Library/ExynosUfsLib/ExynosUfsLib.inf
+# #   Silicon/Samsung/Exynos9820Pkg/Library/ExynosUfsLib/ExynosUfsLib.inf
+  Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosUfsHcDxe/ExynosUfsHcDxe.inf
+  MdeModulePkg/Bus/Ufs/UfsPassThruDxe/UfsPassThruDxe.inf
+  Silicon/Samsung/Exynos9820Pkg/Drivers/S6sy761TouchDxe/S6sy761TouchDxe.inf
+  Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosDwMmcDxe/ExynosDwMmcDxe.inf
+  EmbeddedPkg/Universal/MmcDxe/MmcDxe.inf

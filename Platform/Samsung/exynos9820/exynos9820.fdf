@@ -172,8 +172,13 @@ READ_LOCK_STATUS   = TRUE
   INF Platform/RenegadePkg/Drivers/PlatformSmbiosDxe/PlatformSmbiosDxe.inf
   INF MdeModulePkg/Universal/SmbiosDxe/SmbiosDxe.inf
 
+  INF Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosUfsHcDxe/ExynosUfsHcDxe.inf
+  INF MdeModulePkg/Bus/Ufs/UfsPassThruDxe/UfsPassThruDxe.inf
+  INF Silicon/Samsung/Exynos9820Pkg/Drivers/S6sy761TouchDxe/S6sy761TouchDxe.inf
+  INF Silicon/Samsung/Exynos9820Pkg/Drivers/ExynosDwMmcDxe/ExynosDwMmcDxe.inf
+  INF EmbeddedPkg/Universal/MmcDxe/MmcDxe.inf
   #ufs
-  INF Silicon/Samsung/Exynos9820Pkg/Library/ExynosUfsLib/ExynosUfsLib.inf
+#   INF Silicon/Samsung/Exynos9820Pkg/Library/ExynosUfsLib/ExynosUfsLib.inf
 
   #
   # UEFI applications

@@ -1,0 +1,32 @@
+[Defines]
+  INF_VERSION                    = 0x0001001A
+  BASE_NAME                      = ExynosDwMmcDxe
+  FILE_GUID                      = 7A1D3B09-9820-4C33-9E12-4F5A6B7C8D9E
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = ExynosDwMmcDxeEntryPoint
+
+[Sources]
+  ExynosDwMmcDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+  Silicon/Samsung/Exynos9820Pkg/exynos9820.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  IoLib
+  TimerLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Protocols]
+  gEmbeddedMmcHostProtocolGuid
+  gEfiDevicePathProtocolGuid
+
+[Depex]
+  TRUE
